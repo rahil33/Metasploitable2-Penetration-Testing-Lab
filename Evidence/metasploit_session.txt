@@ -1,0 +1,19 @@
+Metasploit Exploitation Evidence
+
+Target:
+Metasploitable2 Linux VM
+
+Exploit Tested:
+VSFTPD 2.3.4 Backdoor Command Execution
+
+Result:
+Successful Meterpreter session established in controlled lab environment.
+
+Validation Commands:
+
+getuid
+sysinfo
+sessions
+
+Purpose:
+Confirm vulnerability impact and demonstrate exploitation workflow.
